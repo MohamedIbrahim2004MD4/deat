@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Me</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #4facfe, #00f2fe);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            text-align: center;
+            width: 400px;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        p {
+            font-size: 18px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Hello 👋</h1>
+    <div id="result"></div>
+</div>
+
+<script>
+    // Your Data
+    let name = "Mohamed Ibrahim Hassanein";
+    let birthDate = new Date("2004-10-30");
+
+    let now = new Date();
+    let difference = now - birthDate;
+
+    let ageInMinutes = Math.floor(difference / (1000 * 60));
+    let ageInYears = Math.floor(difference / (1000 * 60 * 60 * 24 * 365.25));
+
+    document.getElementById("result").innerHTML = `
+        <h2>My name is ${name}</h2>
+        <p>I am ${ageInYears} years old.</p>
+        <p>I am approximately ${ageInMinutes.toLocaleString()} minutes old.</p>
+        <p>I am passionate about programming and becoming a professional Full Stack Developer 🚀</p>
+    `;
+</script>
+
+</body>
+</html>
